@@ -1,4 +1,4 @@
-# SGMentores (Proyecto Mentores) 
+# SGMentores (Mentorship project) 
 
 **High Level System Design**
 
