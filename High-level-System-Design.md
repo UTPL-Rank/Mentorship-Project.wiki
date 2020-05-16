@@ -23,7 +23,7 @@
 
 ## Change Log
 
-**Since version 1**
+**Since version 2**
 - Added support for data analysis.
 - Added functions for degrees coordinators.
 
