@@ -64,12 +64,12 @@ Describe each route in the application, and its main function.
   route: /panel-control/:periodId/mentores
   description: View all mentors registered in the platform of an specific period
 
-- name: View Mentor Information
+- name: View Mentor
   route: /panel-control/:periodId/mentores/:mentorId
   description: View the information of a mentor, stats, and assigned students
 
 - name: View Mentor History
-  route: /panel-control/:periodId/mentores/:mentorId/historial
+  route: /panel-control/:periodId/mentores/:mentorId/acompañamientos
   description: View the history of the mentor, accompaniments registered
 
 - name: Update Mentor
@@ -84,12 +84,12 @@ Describe each route in the application, and its main function.
   route: /panel-control/:periodId/estudiantes
   description: List all students registered in a specific academic period.
 
-- name: View Student Information
+- name: View Student
   route: /panel-control/:periodId/estudiantes/:studentId
   description: View the information of a student, and mentor
 
 - name: View student history
-  route: /panel-control/:periodId/estudiantes/:studentId/historial
+  route: /panel-control/:periodId/estudiantes/:studentId/acompañamientos
   description: View student accompaniment history
 
 - name: Update student
@@ -100,17 +100,21 @@ Describe each route in the application, and its main function.
 # Accompaniments feature
 #=================================
 
-- name:
-  route:
-  description:
+- name: List Accompaniments
+  route: /panel-control/:periodId/acompañamientos
+  description: List latest accompaniments registered in the platform
 
-- name:
-  route:
-  description:
+- name: View accompaniment
+  route: /panel-control/:periodId/acompañamientos/:accompanimetId
+  description: List accompaniments registered in the platform of an academic period
 
-- name:
-  route:
-  description:
+- name: Update accompaniment
+  route: /panel-control/:periodId/acompañamientos/:accompanimetId/actualizar
+  description: Update accompaniment information, or delete accompaniment
+
+#=================================
+# Accompaniments feature
+#=================================
 
 - name:
   route:
