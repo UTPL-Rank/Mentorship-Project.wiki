@@ -62,15 +62,15 @@ Describe each route in the application, and its main function.
 
 - name: List Coordinators 
   route: /panel-control/:periodId/coordinadores
-  description: 
+  description: View all coordinators registered in the platform of an specific period
 
 - name: View Coordinator
   route: /panel-control/:periodId/coordinadores/:coordinatorId
-  description: 
+  description: View specific information of a coordinator, stats, assigned mentors and students
 
 - name: Update Coordinator
   route: /panel-control/:periodId/coordinadores/:coordinatorId/actualizar
-  description: 
+  description: Update coordinator information, disable coordinator, and delete coordinator.
 
 #=================================
 # Mentors feature
