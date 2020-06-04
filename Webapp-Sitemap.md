@@ -57,6 +57,22 @@ Describe each route in the application, and its main function.
   description: Upload academic degrees information from a csv
 
 #=================================
+# Coordinators feature
+#=================================
+
+- name: List Coordinators 
+  route: /panel-control/:periodId/coordinadores
+  description: 
+
+- name: View Coordinator
+  route: /panel-control/:periodId/coordinadores/:coordinatorId
+  description: 
+
+- name: Update Coordinator
+  route: /panel-control/:periodId/coordinadores/:coordinatorId/actualizar
+  description: 
+
+#=================================
 # Mentors feature
 #=================================
 
@@ -75,6 +91,10 @@ Describe each route in the application, and its main function.
 - name: Update Mentor
   route: /panel-control/:periodId/mentores/:mentorId/actualizar
   description: Update mentor information, transfer coordinator, disable mentor, and delete mentor.
+
+- name: Evaluación Final
+  route: /panel-control/:periodId/mentores/:mentorId/evaluacion-final
+  description: Mentors complete the final evaluatión
 
 #=================================
 # Students feature
@@ -104,6 +124,10 @@ Describe each route in the application, and its main function.
   route: /panel-control/:periodId/acompañamientos
   description: List latest accompaniments registered in the platform
 
+- name: New accompaniment
+  route: /panel-control/:periodId/acompañamientos/nuevo/:mentorId
+  description: Register a new accompaniment
+
 - name: View accompaniment
   route: /panel-control/:periodId/acompañamientos/:accompanimetId
   description: List accompaniments registered in the platform of an academic period
@@ -112,29 +136,20 @@ Describe each route in the application, and its main function.
   route: /panel-control/:periodId/acompañamientos/:accompanimetId/actualizar
   description: Update accompaniment information, or delete accompaniment
 
+- name: Validate accompaniment
+  route: /panel-control/:periodId/acompañamientos/:accompanimentId/calificar/:studentId/:reviewKey
+  description: Review accompaniment
+
 #=================================
-# Accompaniments feature
+# Reports feature
 #=================================
 
-- name:
-  route:
-  description:
+- name: Accompaniments Report
+  route: /panel-control/:periodId/reporte/acompañamientos/:mentorId/:studentId/:semesterKind
+  description: Accompaniments report
 
-- name:
-  route:
-  description:
+- name: Final Evaluation Report
+  route: /panel-control/:periodId/reporte/evaluacion-final/:evalFinal
+  description: Final evaluation report
 
-- name:
-  route:
-  description:
-
-- name:
-  route:
-  description:
-
-- name:
-  route:
-  description:
 ```
-
-
